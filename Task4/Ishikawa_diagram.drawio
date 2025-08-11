@@ -1,0 +1,202 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Страница — 1" id="ZmEffSVWppO8so9ychEs">
+    <mxGraphModel dx="2770" dy="1140" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mtXXwL48022H15rF3uKG-17" value="" style="triangle;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="531" y="320" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-1" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-600" y="400" as="sourcePoint" />
+            <mxPoint x="530" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-2" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-250" y="60" as="sourcePoint" />
+            <mxPoint x="-50" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-4" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-190" y="650" as="sourcePoint" />
+            <mxPoint x="-50" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-5" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="670" as="sourcePoint" />
+            <mxPoint x="350" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-9" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="60" as="sourcePoint" />
+            <mxPoint x="350" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-10" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-570" y="60" as="sourcePoint" />
+            <mxPoint x="-370" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-11" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Инфраструктура&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-640" y="30" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-12" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Программное обеспечение&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-360" y="30" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-13" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Интеграция&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="30" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-14" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Персонал&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-280" y="660" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-15" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;Процессы&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="670" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-16" value="Срыв проекта" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="550" y="380" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-18" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-730" y="120" as="sourcePoint" />
+            <mxPoint x="-540" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-19" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-675" y="210" as="sourcePoint" />
+            <mxPoint x="-485" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-20" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-620" y="300" as="sourcePoint" />
+            <mxPoint x="-430" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-21" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-413" y="120" as="sourcePoint" />
+            <mxPoint x="-223" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-22" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-350" y="210" as="sourcePoint" />
+            <mxPoint x="-160" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-24" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-10" y="120" as="sourcePoint" />
+            <mxPoint x="180" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-25" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="50" y="210" as="sourcePoint" />
+            <mxPoint x="240" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-26" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="300" as="sourcePoint" />
+            <mxPoint x="290" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-27" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-300" y="500" as="sourcePoint" />
+            <mxPoint x="-110" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-28" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-345" y="584" as="sourcePoint" />
+            <mxPoint x="-155" y="584" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-30" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="500" as="sourcePoint" />
+            <mxPoint x="290" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-31" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="50" y="585" as="sourcePoint" />
+            <mxPoint x="240" y="585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-33" value="Долгие сроки поставки оборудования" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-780" y="80" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-35" value="Сложность внедрения и обслуживания" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-740" y="180" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-36" value="Высокая стоимость капитальных затрат" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-720" y="260" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-38" value="Лицензионные ограничения" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-390" y="170" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-40" value="Ошибки проектирования" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="80" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-43" value="Сложности согласования с внешними компаниями" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="170" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-44" value="Низкая производительность ПО" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-350" y="260" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-45" value="Недостаточные меры обеспечения безопасности" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="45" y="260" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-46" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-300" y="300" as="sourcePoint" />
+            <mxPoint x="-110" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-48" value="Не верная оценка трудозатарт на разработку/доработку ПО" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-460" y="80" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-49" value="Недостаточная квалификация для проведения изменений" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-350" y="460" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-50" value="Сопротивление персонала внедрению новых систем и процессов" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-390" y="540" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-52" value="Сложности с переходом на новый процесс&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="540" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-54" value="Ошибки в проектировании целевого процесса" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="460" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-57" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Минимизация рисков&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-760" y="720" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-62" value="&lt;div&gt;Инфраструктура&lt;/div&gt;&lt;div&gt;&amp;nbsp;Выбор оптимального варианта развертывания инфраструктуры: On Site, Cloud или&amp;nbsp; гибрид по критериям стоимости, скорости развертывания. Вопросам поддержки, затрат на персонал. А так же вопросам обеспечения информационной безопасности и законодательства.&lt;/div&gt;&lt;div&gt;Подготовка четкого плана развертывания с учетом всех ограничений выбранного варианта.&amp;nbsp;&amp;nbsp;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-760" y="760" width="430" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-65" value="&lt;div&gt;&lt;div&gt;Программное обеспечение.&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;nbsp;Не верная оценка трудозатрат на разработку/доработку ПО -&amp;nbsp; Разбить разработку на несколько&amp;nbsp; этапов. В первый этап реализовать только&amp;nbsp; MVP.&amp;nbsp; Далее корректировать планы с учетом полученного опыта.&amp;nbsp;&lt;/div&gt;&lt;div&gt;Лицензионные ограничения -&amp;nbsp; Провести аудит условий использования выбранного ПО&amp;nbsp; на предмет соответствия целям и масштабам проекта.&lt;/div&gt;&lt;div&gt;Запланировать проведение нагрузочного тестирования&amp;nbsp; на как можно более ранний этап. Что возможно проверить до начала доработки/внедрения.&amp;nbsp; &amp;nbsp;&lt;/div&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-310" y="760" width="430" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-66" value="&lt;div&gt;Интеграция&lt;/div&gt;&lt;div&gt;Заранее определить технические и организационные требования требования к безопасности. Согласовать и утвердить&amp;nbsp; со всеми участниками интеграционных взаимодействий требования и сроки реализации.&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="131" y="760" width="430" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-67" value="&lt;div&gt;Персонал.&lt;/div&gt;&lt;div&gt;Выбор Технологий с учетом имеющихся компетенцией или&amp;nbsp; организация найма профильных специалистов с необходимыми компенсациями.&lt;/div&gt;&lt;div&gt;Вовлечение ключевых сотрудников в проект.&amp;nbsp; Организация процесса обучения параллельно с разработкой проекта. Сбор и учет обратной связи от сотрудников.&amp;nbsp;&amp;nbsp;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-760" y="920" width="430" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="mtXXwL48022H15rF3uKG-68" value="&lt;div&gt;Процессы&lt;/div&gt;&lt;div&gt;Обсуждение целевого процесса со всеми участвующими в затрагиваемых процессах сторонам.&lt;/div&gt;&lt;div&gt;Проработка плана постепенного перехода на новый процесс, учесть возможность отката или&amp;nbsp; работы 2х версий процессов параллельно&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-299" y="920" width="430" height="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
